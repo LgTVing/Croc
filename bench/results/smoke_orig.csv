@@ -1,0 +1,7 @@
+suite,round,config,dataset,file_bytes,net_profile,bw_mbps,elapsed_sec,throughput_mbs,wire_bytes_up,wire_bytes_down,sha256_ok,go_version,os,arch,gomaxprocs,num_cpu
+smoke,1,croc-orig,text,2097152,50Mbps,50.0,0.7489,2.6706,1374581,1375243,true,go1.27.4,windows,amd64,16,16
+smoke,2,croc-orig,text,2097152,50Mbps,50.0,0.6928,2.8869,1374582,1375242,true,go1.27.4,windows,amd64,16,16
+smoke,1,croc-orig,random,1048576,50Mbps,50.0,0.3854,2.5945,1056397,1057058,true,go1.27.4,windows,amd64,16,16
+smoke,2,croc-orig,random,1048576,50Mbps,50.0,0.3872,2.5830,1056402,1057066,true,go1.27.4,windows,amd64,16,16
+smoke,1,croc-orig,mixed,2097152,10Mbps,10.0,1.5615,1.2808,1666444,1667106,true,go1.27.4,windows,amd64,16,16
+smoke,2,croc-orig,mixed,2097152,10Mbps,10.0,1.5671,1.2762,1666445,1667107,true,go1.27.4,windows,amd64,16,16
