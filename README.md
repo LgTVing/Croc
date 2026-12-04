@@ -34,6 +34,14 @@ Xem đầy đủ số liệu, 95% Bootstrap CI, Oracle Regret và biểu đồ t
 - [`docs/results.md`](docs/results.md) và [`docs/BaoCao_KetQua_Croc_Adapt_v2.docx`](docs/BaoCao_KetQua_Croc_Adapt_v2.docx)
 - [`docs/decisions.md`](docs/decisions.md) · [`docs/dataflow.md`](docs/dataflow.md) · [`docs/agent.md`](docs/agent.md)
 
+### Biểu đồ kết quả chính
+
+![Ablation Speedup vs croc-orig](bench/results/charts/fig_ablation_speedup.png)
+
+![Wire Bytes Ratio @ 50 Mbps](bench/results/charts/fig_ablation_wire_ratio.png)
+
+![Phase 4 Go/No-Go II-lite](bench/results/charts/fig_phase4_gonogo.png)
+
 ---
 
 ## 3. Cài đặt, Biên dịch & Chạy nhanh

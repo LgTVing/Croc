@@ -96,9 +96,12 @@ Chạy **5 vòng xen kẽ (interleaved rounds)** trên proxy TCP giới hạn b�
 ---
 
 ## 4. Biểu đồ kết quả
-- [fig_ablation_speedup.png](file:///d:/Lập%20trình%20mạng/CuoiKi/croc-adapt/bench/results/charts/fig_ablation_speedup.png)
-- [fig_ablation_wire_ratio.png](file:///d:/Lập%20trình%20mạng/CuoiKi/croc-adapt/bench/results/charts/fig_ablation_wire_ratio.png)
-- [fig_phase4_gonogo.png](file:///d:/Lập%20trình%20mạng/CuoiKi/croc-adapt/bench/results/charts/fig_phase4_gonogo.png)
+
+![Tỉ số tăng tốc Ablation so với croc-orig](../bench/results/charts/fig_ablation_speedup.png)
+
+![Tỉ lệ byte trên dây @ 50 Mbps](../bench/results/charts/fig_ablation_wire_ratio.png)
+
+![Đánh giá cổng Go/No-Go Phase 4 II-lite](../bench/results/charts/fig_phase4_gonogo.png)
 
 ---
 
